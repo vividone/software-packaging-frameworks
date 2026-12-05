@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+billing_django_service.egg-info/PKG-INFO
+billing_django_service.egg-info/SOURCES.txt
+billing_django_service.egg-info/dependency_links.txt
+billing_django_service.egg-info/requires.txt
+billing_django_service.egg-info/top_level.txt
+billing_pkg/__init__.py
+billing_pkg/settings.py

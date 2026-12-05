@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: billing-django-service
+Version: 1.2.0
+Summary: Django service packaged as a distributable PEP 517 wheel with externalized settings
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: Django==5.1.4
+Requires-Dist: gunicorn==23.0.0
+
+# Billing Django Service v1.2.0
