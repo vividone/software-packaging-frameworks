@@ -1,0 +1,17 @@
+{
+  "name": "@vividone/inventory-api",
+  "version": "1.2.0",
+  "description": "Node.js service demonstrating SemVer, lockfiles, env separation, and npm pack bundling",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "package": "mkdir -p dist && npm pack --pack-destination ./dist"
+  },
+  "keywords": ["devops", "packaging", "semver"],
+  "author": "Victor Olaitan",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1"
+  }
+}
