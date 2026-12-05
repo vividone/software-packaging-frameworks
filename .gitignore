@@ -1,0 +1,14 @@
+# Dependencies & Virtual Environments
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets & Local Overrides
+.env
+*.local
+
+# Keep generated distributables in dist/ and target/ for assignment submission
+!node-service/dist/*.tgz
+!django-service/dist/*.whl
+!springboot-service/target/*.jar
